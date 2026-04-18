@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Vires Game Launcher</title>
+        <link rel="stylesheet" href="css.css">
+    </head>
+    <body>
+        <button class="dark-button">Download for windows</button>
+        <button id="about-us">about us</button>
+        <button class="news">news</button>
+        <button class="contact">contact</button>
+        <button class="portfolio">portfolio</button>
+        <script>
+document.getElementById("about-us").onclick = function() {
+    window.location.href = "about-us.html";
+    }  
+document.getElementById("about-us").onclick = function() {
+    window.location.href = "about-us.html";
+    }
+
+document.querySelector(".news").onclick = function() {
+    window.location.href = "news.html";
+};
+
+document.querySelector(".contact").onclick = function() {
+    window.location.href = "contact.html";
+};
+document.querySelector(".portfolio").onclick = function() {
+    window.location.href = "portfolio.html";
+};
+
+
+    // Найдём все кнопки на странице
+document.querySelectorAll('button').forEach(btn => {
+    if (btn.innerText.toLowerCase().includes('back')) {
+        // "Телепортируем" кнопку влево на 500px
+        btn.style.position = 'absolute';
+        btn.style.left = '500px';
+        btn.style.top = '50px'; // по желанию
+    }
+});
+</script>
+        </body>
+</html>

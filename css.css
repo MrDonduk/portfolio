@@ -1,0 +1,104 @@
+body {
+    background-image: url(background.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 78vh
+}
+
+.dark-button {
+    background-color: darkblue;
+    color: white;
+    padding: 18px 30px;
+    border: none;
+    border-radius: 8px;
+    font-size: 20px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    position: absolute;
+    left: 50%;          
+    top: 50%;           
+    transform: translate(-50%, -50%); 
+}
+
+.dark-button:hover{
+ background-color: #0e36a3;
+}
+
+#about-us {
+    background: transparent;
+    color: white;
+
+    padding: 16px 31px;
+    border: none;
+    outline: none;
+    border-radius: 8px;
+
+    font-size: 20px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+#about-us:hover{
+    background-color: rgb(8, 14, 125);
+}
+
+.news {
+    background: transparent;
+    color: white;
+
+    padding: 16px 31px;
+    border: none;
+    outline: none;
+    border-radius: 8px;
+
+    font-size: 20px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+
+.news:hover{
+    background-color: rgb(8, 14, 125);
+}
+
+.contact {
+    background: transparent;
+    color: white;
+
+    padding: 16px 31px;
+    border: none;
+    outline: none;
+    border-radius: 8px;
+
+    font-size: 20px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+
+.contact:hover{
+    background-color: rgb(8, 14, 125);
+}
+
+
+.portfolio {
+    background: transparent;
+    color: white;
+
+    padding: 16px 31px;
+    border: none;
+    outline: none;
+    border-radius: 8px;
+
+    font-size: 20px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+
+.portfolio:hover{
+    background-color: rgb(8, 14, 125);
+}
+
